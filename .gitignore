@@ -1,0 +1,24 @@
+# Miljö- och hemliga filer
+.env
+.env.local
+*.key
+*.pem
+
+# Editor/OS
+.DS_Store
+.vscode/
+.idea/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Claude Code lokala/maskin-specifika filer (committas INTE)
+.claude/settings.local.md
+CLAUDE.local.md
+
+# Gemini / Antigravity lokala/maskin-specifika filer (committas INTE)
+GEMINI.local.md
+.gemini/settings.local.json
+.agents/hooks.local.json
